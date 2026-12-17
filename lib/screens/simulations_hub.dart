@@ -345,7 +345,7 @@ class _SimulationsHubScreenState extends State<SimulationsHubScreen> {
     _SimEntry(
       title: 'Running WC cistern',
       subtitle:
-          'Float valve vs flush diaphragm, dye test, set the level right.',
+          'Float valve, overfilling into the pan, flush diaphragm, dye test.',
       category: 'Faults',
       icon: Icons.water,
       accent: AppColors.coldWater,

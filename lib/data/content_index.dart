@@ -464,7 +464,7 @@ const List<_SimDef> _sims = <_SimDef>[
   _SimDef(
     'running_wc',
     'Running WC cistern',
-    'Float valve vs flush diaphragm, dye test, set the level right.',
+    'Float valve, overfilling into the pan, flush diaphragm, dye test.',
     'Faults',
     Icons.water,
     AppColors.coldWater,
